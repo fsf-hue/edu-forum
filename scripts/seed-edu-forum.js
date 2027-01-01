@@ -78,6 +78,8 @@ async function main() {
 		sendValidationEmail: 0,
 		autoDetectLang: 0,
 		disableChat: 1,
+		homePageRoute: 'recent',
+		allowUserHomePage: 0,
 	});
 	console.log('Updated site config (fa-IR RTL, uploads, registration).');
 
@@ -111,34 +113,35 @@ async function main() {
 
 	const categorySpecs = [
 		{ name: 'اطلاعیه‌ها و راهنمای انجمن', description: 'قوانین، اطلاعیه‌ها و راهنمای استفاده از فرمول‌های ریاضی و امکانات انجمن', icon: 'fa-bullhorn', bgColor: '#475569', color: '#ffffff' },
-		{ name: 'ریاضیات و حسابان', description: 'پرسش و پاسخ در مباحث ریاضی، حسابان، هندسه، آمار و احتمال', icon: 'fa-square-root-variable', bgColor: '#2563eb', color: '#ffffff' },
-		{ name: 'فیزیک و مکانیک', description: 'حل مسائل فیزیک دهم، یازدهم، دوازدهم و المپیاد فیزیک', icon: 'fa-atom', bgColor: '#7c3aed', color: '#ffffff' },
-		{ name: 'شیمی و آزمایشگاه', description: 'شیمی آلی، معدنی، استوکیومتری و مسائل کنکور و امتحانات', icon: 'fa-flask', bgColor: '#059669', color: '#ffffff' },
-		{ name: 'زیست‌شناسی', description: 'نکات و پرسش‌های زیست‌شناسی، ژنتیک و فیزیولوژی', icon: 'fa-dna', bgColor: '#16a34a', color: '#ffffff' },
-		{ name: 'ادبیات، عربی و زبان', description: 'قواعد عربی، آرایه‌های ادبی، دستور زبان فارسی و زبان انگلیسی', icon: 'fa-book-open', bgColor: '#d97706', color: '#ffffff' },
-		{ name: 'برنامه‌نویسی و کامپیوتر', description: 'الگوریتم، پایتون، جاوااسکریپت، وب و مباحث المپیاد کامپیوتر', icon: 'fa-laptop-code', bgColor: '#0891b2', color: '#ffffff' },
+		{ name: 'ریاضیات و حسابان', description: 'ریاضی پایه، حسابان، توابع، حد، مشتق و انتگرال', icon: 'fa-square-root-variable', bgColor: '#2563eb', color: '#ffffff' },
+		{ name: 'هندسه و گسسته', description: 'هندسه تحلیلی، هندسه فضایی، نظریه اعداد و ریاضیات گسسته', icon: 'fa-shapes', bgColor: '#4f46e5', color: '#ffffff' },
+		{ name: 'آمار و احتمال', description: 'آمار توصیفی، ترکیبیات و احتمال', icon: 'fa-chart-column', bgColor: '#0284c7', color: '#ffffff' },
+		{ name: 'فیزیک و مکانیک', description: 'فیزیک دهم، یازدهم، دوازدهم، مکانیک، الکتریسیته و مغناطیس', icon: 'fa-atom', bgColor: '#7c3aed', color: '#ffffff' },
+		{ name: 'شیمی و آزمایشگاه', description: 'شیمی آلی، معدنی، استوکیومتری، ترمودینامیک و سینتیک', icon: 'fa-flask', bgColor: '#059669', color: '#ffffff' },
+		{ name: 'زیست‌شناسی', description: 'زیست‌شناسی دهم، یازدهم، دوازدهم، ژنتیک و فیزیولوژی', icon: 'fa-dna', bgColor: '#16a34a', color: '#ffffff' },
+		{ name: 'زمین‌شناسی', description: 'مباحث زمین‌شناسی و علوم زمین رشته تجربی', icon: 'fa-mountain', bgColor: '#65a30d', color: '#ffffff' },
+		{ name: 'ادبیات، عربی و زبان', description: 'دروس عمومی: ادبیات فارسی، عربی، دینی و زبان انگلیسی', icon: 'fa-book-open', bgColor: '#d97706', color: '#ffffff' },
 		{ name: 'مشاوره تحصیلی و برنامه‌ریزی', description: 'روش‌های مطالعه، برنامه‌ریزی درسی، کنکور و انتخاب رشته', icon: 'fa-compass', bgColor: '#db2777', color: '#ffffff' },
 	];
 
 	const createdCids = {};
-	if (!hasPersianCat) {
-		for (const c of existingCats) {
-			if (c && c.cid && ['Announcements', 'General Discussion', 'Comments & Feedback', 'Blogs'].includes(c.name)) {
-				await categories.purge(c.cid, 1);
-			}
+	for (const c of existingCats) {
+		if (c && c.cid && ['Announcements', 'General Discussion', 'Comments & Feedback', 'Blogs'].includes(c.name)) {
+			await categories.purge(c.cid, 1);
+		} else if (c && c.cid) {
+			createdCids[c.name] = c.cid;
 		}
-		for (let i = 0; i < categorySpecs.length; i += 1) {
-			const spec = categorySpecs[i];
+	}
+
+	for (let i = 0; i < categorySpecs.length; i += 1) {
+		const spec = categorySpecs[i];
+		if (!createdCids[spec.name]) {
 			const cat = await categories.create({
 				...spec,
 				order: i + 1,
 			});
 			createdCids[spec.name] = cat.cid;
 			console.log(`Created category [${cat.cid}]: ${spec.name}`);
-		}
-	} else {
-		for (const c of existingCats) {
-			if (c) createdCids[c.name] = c.cid;
 		}
 	}
 

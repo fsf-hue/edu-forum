@@ -158,6 +158,20 @@
 		}
 
 		if (Array.isArray(ajaxify.data.topics)) {
+			const topicListEl = document.querySelector('[component="category"]');
+			if (topicListEl && !document.querySelector('.edu-topic-filter-bar')) {
+				const bar = document.createElement('div');
+				bar.className = 'edu-topic-filter-bar d-flex align-items-center gap-2 mb-3';
+				bar.innerHTML = `
+					<span class="text-muted small">فیلتر وضعیت:</span>
+					<button type="button" class="btn btn-sm btn-primary edu-filter-btn active" data-edu-filter="all">همه تاپیک‌ها</button>
+					<button type="button" class="btn btn-sm btn-outline-warning edu-filter-btn" data-edu-filter="unsolved">
+						<i class="fa fa-clock"></i> فقط حل‌نشده‌ها
+					</button>
+				`;
+				topicListEl.parentElement.insertBefore(bar, topicListEl);
+			}
+
 			const topicMap = new Map();
 			ajaxify.data.topics.forEach((t) => {
 				if (t && t.tid) topicMap.set(String(t.tid), t);
@@ -165,6 +179,9 @@
 			document.querySelectorAll('[component="category/topic"]').forEach((row) => {
 				const tid = row.getAttribute('data-tid');
 				const tData = topicMap.get(String(tid));
+				if (tData) {
+					row.setAttribute('data-edu-solved', tData.isSolved ? '1' : (String(tData.cid) === '5' ? 'guide' : '0'));
+				}
 				const titleLink = row.querySelector('[component="topic/header"] a');
 				if (titleLink) {
 					mathTargets.push(titleLink);
@@ -186,6 +203,25 @@
 
 		renderLatexInElements(mathTargets);
 	}
+
+	$(document).on('click', '.edu-filter-btn', function () {
+		const btn = $(this);
+		const mode = btn.attr('data-edu-filter');
+		$('.edu-filter-btn').removeClass('active btn-primary btn-warning').addClass(function () {
+			return $(this).attr('data-edu-filter') === 'unsolved' ? 'btn-outline-warning' : 'btn-outline-primary';
+		});
+		if (mode === 'unsolved') {
+			btn.removeClass('btn-outline-warning').addClass('active btn-warning');
+			document.querySelectorAll('[component="category/topic"]').forEach((row) => {
+				row.style.display = row.getAttribute('data-edu-solved') === '0' ? '' : 'none';
+			});
+		} else {
+			btn.removeClass('btn-outline-primary').addClass('active btn-primary');
+			document.querySelectorAll('[component="category/topic"]').forEach((row) => {
+				row.style.display = '';
+			});
+		}
+	});
 
 	$(document).on('click', '[data-edu-accept]', function () {
 		const btn = $(this);
