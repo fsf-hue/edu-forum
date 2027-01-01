@@ -8,7 +8,7 @@
 				<div class="card-body">
 					<p class="text-muted small">ثبت‌نام عمومی در انجمن غیرفعال است. فقط مدیر می‌تواند حساب بسازد و نام کاربری و رمز عبور را در اختیار دانش‌آموز یا استاد قرار دهد.</p>
 					<form id="edu-create-user-form" class="row g-3">
-						<div class="col-md-3">
+						<div class="col-md-2">
 							<label class="form-label">نام کاربری (انگلیسی)</label>
 							<input type="text" class="form-control" name="username" placeholder="مثلاً s_ahmadi" required />
 						</div>
@@ -16,19 +16,19 @@
 							<label class="form-label">نام و نام خانوادگی</label>
 							<input type="text" class="form-control" name="fullname" placeholder="مثلاً سارا احمدی" required />
 						</div>
-						<div class="col-md-3">
+						<div class="col-md-2">
 							<label class="form-label">رمز عبور</label>
 							<input type="text" class="form-control" name="password" placeholder="حداقل ۶ کاراکتر" required minlength="6" />
 						</div>
-						<div class="col-md-2">
+						<div class="col-md-3">
 							<label class="form-label">نقش کاربر</label>
 							<select class="form-select" name="role">
 								<option value="student">دانش‌آموز</option>
 								<option value="teacher">استاد / مدرس</option>
 							</select>
 						</div>
-						<div class="col-md-1 d-flex align-items-end">
-							<button type="submit" class="btn btn-success w-100">ایجاد</button>
+						<div class="col-md-2 d-flex align-items-end">
+							<button type="submit" class="btn btn-success w-100 text-nowrap">ایجاد کاربر</button>
 						</div>
 					</form>
 				</div>

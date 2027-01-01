@@ -68,7 +68,34 @@ async function renderAdminPage(req, res) {
 }
 
 plugin.init = async function (params) {
-	const { router, middleware } = params;
+	const { router, middleware, app } = params;
+
+	// Closed-forum mode: guests must log in before viewing categories, topics, or files
+	app.use((req, res, next) => {
+		const isLoggedIn = Boolean(req.uid || (req.session && req.session.passport && req.session.passport.user));
+		if (isLoggedIn) {
+			return next();
+		}
+		const p = req.path || '/';
+		const allowedPrefixes = [
+			'/login',
+			'/reset',
+			'/assets/',
+			'/api/config',
+			'/api/login',
+			'/api/v3/utilities/login',
+			'/socket.io',
+			'/favicon.ico',
+			'/robots.txt',
+		];
+		if (allowedPrefixes.some(prefix => p === prefix || p.startsWith(prefix))) {
+			return next();
+		}
+		if (p.startsWith('/api/')) {
+			return res.status(401).json({ error: 'برای مشاهده انجمن باید وارد حساب کاربری خود شوید.' });
+		}
+		return res.redirect('/login');
+	});
 
 	routeHelpers.setupAdminPageRoute(router, '/admin/plugins/edu-forum', renderAdminPage);
 
