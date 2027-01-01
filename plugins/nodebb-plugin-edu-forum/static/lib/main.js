@@ -136,13 +136,15 @@
 	function enhanceTopicLists() {
 		if (!ajaxify.data) return;
 
-		if (ajaxify.data.template && ajaxify.data.template.topic && ajaxify.data.isSolved) {
-			const titleEl = document.querySelector('[component="topic/title"]');
-			if (titleEl && !titleEl.querySelector('.edu-badge-solved')) {
+		const mathTargets = [];
+		const mainTitleEl = document.querySelector('[component="topic/title"]');
+		if (mainTitleEl) {
+			mathTargets.push(mainTitleEl);
+			if (ajaxify.data.template && ajaxify.data.template.topic && ajaxify.data.isSolved && !mainTitleEl.querySelector('.edu-badge-solved')) {
 				const badge = document.createElement('span');
 				badge.className = 'edu-badge-solved';
 				badge.innerHTML = '<i class="fa fa-check-circle"></i> حل شده';
-				titleEl.prepend(badge);
+				mainTitleEl.prepend(badge);
 			}
 		}
 
@@ -152,9 +154,10 @@
 			);
 			document.querySelectorAll('[component="category/topic"]').forEach((row) => {
 				const tid = row.getAttribute('data-tid');
-				if (solvedTids.has(String(tid))) {
-					const titleLink = row.querySelector('[component="topic/header"] a');
-					if (titleLink && !titleLink.parentElement.querySelector('.edu-badge-solved')) {
+				const titleLink = row.querySelector('[component="topic/header"] a');
+				if (titleLink) {
+					mathTargets.push(titleLink);
+					if (solvedTids.has(String(tid)) && !titleLink.parentElement.querySelector('.edu-badge-solved')) {
 						const badge = document.createElement('span');
 						badge.className = 'edu-badge-solved';
 						badge.innerHTML = '<i class="fa fa-check-circle"></i> حل شده';
@@ -163,6 +166,8 @@
 				}
 			});
 		}
+
+		renderLatexInElements(mathTargets);
 	}
 
 	$(document).on('click', '[data-edu-accept]', function () {

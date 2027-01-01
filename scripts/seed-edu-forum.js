@@ -74,6 +74,7 @@ async function main() {
 		newbieReputationThreshold: 0,
 		requireEmailConfirmation: 0,
 		sendValidationEmail: 0,
+		autoDetectLang: 0,
 	});
 	console.log('Updated site config (fa-IR RTL, uploads, registration).');
 
@@ -130,17 +131,21 @@ async function main() {
 				order: i + 1,
 			});
 			createdCids[spec.name] = cat.cid;
-			await privileges.categories.give(
-				['find', 'read', 'topics:read', 'topics:create', 'topics:reply', 'upload:post:image', 'upload:post:file'],
-				cat.cid,
-				'registered-users'
-			);
 			console.log(`Created category [${cat.cid}]: ${spec.name}`);
 		}
 	} else {
 		for (const c of existingCats) {
 			if (c) createdCids[c.name] = c.cid;
 		}
+	}
+
+	for (const cid of Object.values(createdCids)) {
+		await privileges.categories.give(['find', 'read', 'topics:read'], cid, 'guests');
+		await privileges.categories.give(
+			['find', 'read', 'topics:read', 'topics:create', 'topics:reply', 'upload:post:image', 'upload:post:file'],
+			cid,
+			'registered-users'
+		);
 	}
 
 	// 5. Create demo Teacher and Student accounts if they don't exist
