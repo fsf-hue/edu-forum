@@ -69,9 +69,10 @@ echo "Running edu-forum seed..."
 node scripts/seed-edu-forum.js
 
 if [ ! -f build/cache-buster ]; then
-  echo "Building NodeBB assets..."
-  ./nodebb build
+  echo "Building NodeBB assets in low-memory series mode..."
+  NODE_OPTIONS="--max-old-space-size=350" ./nodebb build --series
 fi
 
 echo "Starting NodeBB..."
+export NODE_OPTIONS="--max-old-space-size=384"
 exec node loader.js --no-daemon
