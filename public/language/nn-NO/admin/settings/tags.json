@@ -1,0 +1,15 @@
+{
+    "tag": "Innstilling for emneord",
+    "link-to-manage": "Administrer emneord",
+    "system-tags": "Systememneord",
+    "system-tags-help": "Systememneord vert brukt til spesifikke føremål i forumet.",
+    "tags-per-topic": "Emneord per tråd",
+    "min-per-topic": "Minimum emnerord per tråd",
+    "max-per-topic": "Maksimum emnerord per tråd",
+    "min-length": "Minimum lengd på emneord",
+    "max-length": "Maksimum lengd på emneord",
+    "case-sensitive": "Skil mellom store og små bokstavar i emneord",
+    "case-sensitive-help": "Når dette er aktivert, blir det skilt mellom store og små bokstavar i emneord (#NodeBB og #nodebb blir handsama som ulike emneord). Når dette er deaktivert, blir emneord gjorde om til små bokstavar.",
+    "related-topics": "Relaterte emne",
+    "max-related-topics": "Maksimum relaterte emne"
+}

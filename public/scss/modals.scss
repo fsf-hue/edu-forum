@@ -1,0 +1,49 @@
+.tool-modal {
+	position: fixed;
+	bottom: 10%;
+	right: 2rem;
+	z-index: $zindex-modal;
+	[component="category-selector-selected"] span {
+		display: inline-flex!important;
+	}
+	.bootstrap-tagsinput {
+		input {
+			width: 100%;
+		}
+		.ui-autocomplete {
+			max-height: 350px;
+			overflow-x: hidden;
+			overflow-y: auto;
+		}
+	}
+}
+
+@include media-breakpoint-down(md) {
+	.tool-modal {
+		margin: 0 $spacer;
+		right: 0;
+	}
+}
+
+@include media-breakpoint-up(md) {
+	.tool-modal {
+		max-width: 500px;
+	}
+}
+
+#crop-picture-modal {
+	// cropperjs 2.x renders a web component canvas in place of the image.
+	// direction is inherited across Shadow DOM boundaries, and cropper-image / cropper-selection
+	// assume LTR coordinates when computing transforms and exporting via $toCanvas().
+	.cropper,
+	cropper-canvas {
+		/*rtl:begin:ignore*/
+		direction: ltr;
+		/*rtl:end:ignore*/
+	}
+
+	cropper-canvas {
+		width: 100%;
+		max-width: 100%;
+	}
+}

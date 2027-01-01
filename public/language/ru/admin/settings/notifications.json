@@ -1,0 +1,14 @@
+{
+	"notifications": "Уведомления",
+	"disable-notification-emails": "Отключить письма с уведомлениями",
+	"welcome-notification": "Приветственное уведомление",
+	"welcome-notification-link": "Ссылка в уведомлении",
+	"welcome-notification-uid": "UID отправителя",
+	"post-queue-notification-uid": "Пользователь для уведомлений очереди (UID)",
+	"notification-uid-help": "Если указан, уведомление отправляется от имени этого пользователя. Иначе это будет системное уведомление.",
+	"notification-delay": "Задержка отправки писем с уведомлениями (секунды)",
+	"notification-delay-help": "Если пользователь прочитал уведомление за это время, письмо не отправляется.<br/>По умолчанию: 60 секунд.",
+	"tinycon.settings": "Tinycon",
+	"tinycon.notification-color": "Цвет уведомления",
+	"tinycon.notification-background": "Фон уведомления"
+}

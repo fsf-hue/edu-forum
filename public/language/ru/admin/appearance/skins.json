@@ -1,0 +1,18 @@
+{
+	"skins": "Стили",
+	"bootswatch-skins": "Стили Bootswatch",
+	"custom-skins": "Собственные стили",
+	"add-skin": "Добавить стиль",
+	"save-custom-skins": "Сохранить собственные стили",
+	"save-custom-skins-success": "Собственные стили сохранены",
+	"custom-skin-name": "Название стиля",
+	"custom-skin-variables": "Переменные стиля",
+	"loading": "Загрузка стилей...",
+	"homepage": "Домашняя страница",
+	"select-skin": "Выбрать стиль",
+	"revert-skin": "Вернуть стиль по умолчанию",
+	"current-skin": "Текущий стиль",
+	"skin-updated": "Стиль обновлён",
+	"applied-success": "Стиль %1 применён",
+	"revert-success": "Стиль возвращён к цветам по умолчанию"
+}

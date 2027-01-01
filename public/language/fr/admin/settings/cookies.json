@@ -1,0 +1,15 @@
+{
+	"eu-consent": "Consentement de l'Union européenne",
+	"consent.enabled": "Activé",
+	"consent.message": "Message de notification",
+	"consent.acceptance": "Message d'acceptation",
+	"consent.link-text": "Texte du lien vers la politique",
+	"consent.link-url": "URL du lien vers la politique",
+	"consent.blank-localised-default": "Laisser vide pour utiliser les textes localisés par défaut de NodeBB",
+	"settings": "Réglages",
+	"cookie-domain": "Domaine du cookie de session",
+	"max-user-sessions": "Nombre maximum de sessions actives par utilisateur",
+	"blank-default": "Laisser vide pour la valeur par défaut",
+	"revoke-all-sessions": "Révoquer toutes les sessions",
+	"revoke-all-sessions-desc": "Cette opération supprimera toutes les sessions, vous serez déconnecté et devrez vous reconnecter !"
+}

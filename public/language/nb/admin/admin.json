@@ -1,0 +1,28 @@
+{
+	"alert.confirm-rebuild-and-restart": "Er du sikker på at du vil gjenoppbygge og restarte NodeBB?",
+	"alert.confirm-restart": "Er du sikker på at du ønsker å restarte NodeBB?",
+	"rebuilding.title": "Bygger på nytt... <i class=\"fa fa-spin fa-refresh\"></i>",
+	"rebuilding.message": "NodeBB bygger front-end-ressurser på nytt (css, javascript osv.).",
+	"rebuildrestart.success.title": "<i class=\"fa fa-check\"></i> Vellykket",
+	"rebuilding.success.message": "NodeBB er bygget på nytt og startet på nytt.",
+	"build.complete": "Bygging fullført!... <i class=\"fa fa-spin fa-refresh\"></i>",
+
+	"restarting.title": "Starter på nytt... <i class=\"fa fa-spin fa-refresh\"></i>",
+	"restarting.message": "NodeBB starter på nytt.",
+	"restarting.success.message": "NodeBB er startet på nytt.",
+
+
+	"acp-title": "%1 | NodeBB Admin Kontrollpanel",
+	"settings-header-contents": "Innhold",
+	"changes-saved": "Endringer lagret",
+	"changes-saved-message": "Dine endringer i NodeBB-konfigurasjonen har blitt lagret.",
+	"changes-not-saved": "Endringer ikke lagret",
+	"changes-not-saved-message": "NodeBB støtte på et problem ved lagring av endringer. (%1)",
+	"save-changes": "Lagre endringer",
+	"min": "Min:",
+	"max": "Maks:",
+	"view": "Se",
+	"edit": "Rediger",
+	"add": "Legg til",
+	"select-icon": "Velg ikon"
+}

@@ -1,0 +1,28 @@
+{
+	"alert.confirm-rebuild-and-restart": "Czy na pewno chcesz przebudować i zrestartować NodeBB?",
+	"alert.confirm-restart": "Czy na pewno chcesz zrestartować NodeBB?",
+	"rebuilding.title": "Przebudowywanie... <i class=\"fa fa-spin fa-refresh\"></i>",
+	"rebuilding.message": "NodeBB przebudowuje zasoby interfejsu (css, javascript, itp.).",
+	"rebuildrestart.success.title": "<i class=\"fa fa-check\"></i> Sukces",
+	"rebuilding.success.message": "NodeBB został pomyślnie przebudowany i uruchomiony ponownie.",
+	"build.complete": "Budowa zakończona!... <i class=\"fa fa-spin fa-refresh\"></i>",
+
+	"restarting.title": "Ponowne uruchamianie... <i class=\"fa fa-spin fa-refresh\"></i>",
+	"restarting.message": "NodeBB uruchamia się ponownie.",
+	"restarting.success.message": "NodeBB uruchomił się ponownie.",
+
+
+	"acp-title": "%1 | Panel administracyjny NodeBB",
+	"settings-header-contents": "Zawartość",
+	"changes-saved": "Zapisano zmiany",
+	"changes-saved-message": "Twoje zmiany do konfiguracji NodeBB zostały zapisane.",
+	"changes-not-saved": "Zmiany nie zostały zapisane",
+	"changes-not-saved-message": "Wystąpił błąd podczas zapisywania zmian. (%1)",
+	"save-changes": "Zapisz zmiany",
+	"min": "Min:",
+	"max": "Max:",
+	"view": "Podgląd",
+	"edit": "Zmień",
+	"add": "Dodaj",
+	"select-icon": "Wybierz ikonę"
+}

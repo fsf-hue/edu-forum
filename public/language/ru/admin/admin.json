@@ -1,0 +1,28 @@
+{
+	"alert.confirm-rebuild-and-restart": "Вы уверены, что хотите пересобрать и перезапустить NodeBB?",
+	"alert.confirm-restart": "Вы уверены, что хотите перезапустить NodeBB?",
+	"rebuilding.title": "Пересборка... <i class=\"fa fa-spin fa-refresh\"></i>",
+	"rebuilding.message": "NodeBB пересобирает ресурсы интерфейса (css, javascript и т. д.).",
+	"rebuildrestart.success.title": "<i class=\"fa fa-check\"></i> Готово",
+	"rebuilding.success.message": "NodeBB успешно пересобран и перезапущен.",
+	"build.complete": "Сборка завершена!... <i class=\"fa fa-spin fa-refresh\"></i>",
+
+	"restarting.title": "Перезапуск... <i class=\"fa fa-spin fa-refresh\"></i>",
+	"restarting.message": "NodeBB перезапускается.",
+	"restarting.success.message": "NodeBB успешно перезапущен.",
+
+
+	"acp-title": "%1 | Панель администратора NodeBB",
+	"settings-header-contents": "Содержание",
+	"changes-saved": "Изменения сохранены",
+	"changes-saved-message": "Изменения в настройках NodeBB сохранены.",
+	"changes-not-saved": "Изменения не сохранены",
+	"changes-not-saved-message": "Произошла ошибка NodeBB при сохранении Ваших изменений (%1)",
+	"save-changes": "Сохранить изменения",
+	"min": "Мин.:",
+	"max": "Макс.:",
+	"view": "Открыть",
+	"edit": "Изменить",
+	"add": "Добавить",
+	"select-icon": "Выбрать значок"
+}

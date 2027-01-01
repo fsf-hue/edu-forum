@@ -1,0 +1,23 @@
+{
+  "id": "nodebb-plugin-edu-forum",
+  "name": "انجمن آموزشی (دانش‌آموز و استاد)",
+  "description": "افزونه نقش‌های دانش‌آموز و استاد، پاسخ تاییدشده و پشتیبانی از فرمول‌های ریاضی LaTeX",
+  "library": "./library.js",
+  "hooks": [
+    { "hook": "static:app.load", "method": "init" },
+    { "hook": "filter:register.build", "method": "addRegistrationRoleField" },
+    { "hook": "action:user.create", "method": "assignRoleOnCreate" },
+    { "hook": "filter:post.getPosts", "method": "enrichPostsWithRoleAndAccepted" },
+    { "hook": "filter:topic.get", "method": "enrichTopicWithAccepted" },
+    { "hook": "filter:topics.get", "method": "enrichTopicsList" }
+  ],
+  "scripts": [
+    "static/lib/main.js"
+  ],
+  "scss": [
+    "static/scss/edu-forum.scss"
+  ],
+  "staticDirs": {
+    "katex": "../../node_modules/katex/dist"
+  }
+}

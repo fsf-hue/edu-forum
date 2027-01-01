@@ -1,0 +1,20 @@
+{
+	"customise": "Personnaliser",
+	"custom-css": "CSS/SASS personnalisé",
+	"custom-css.description": "Saisissez vos propres déclarations CSS/SASS ici, elles seront appliquées après tous les autres styles.",
+	"custom-css.enable": "Activer le CSS/SASS personnalisé",
+
+	"custom-js": "Javascript personnalisé",
+	"custom-js.description": "Saisissez votre propre javascript ici. Il sera exécuté une fois la page entièrement chargée.",
+	"custom-js.enable": "Activer le Javascript personnalisé",
+
+	"custom-header": "En-tête personnalisé",
+	"custom-header.description": "Saisissez du HTML personnalisé ici (par ex. balises meta, etc.), il sera ajouté à la section <code>&lt;head&gt;</code> du balisage de votre forum. Les balises script sont autorisées, mais déconseillées, puisque l'onglet <a href=\"#custom-js\" data-toggle=\"tab\">Javascript personnalisé</a> est disponible.",
+	"custom-header.enable": "Activer l'en-tête personnalisé",
+
+	"custom-css.livereload": "Activer le rechargement en direct",
+	"custom-css.livereload.description": "Activez cette option pour forcer toutes les sessions, sur chaque appareil connecté à votre compte, à se rafraîchir chaque fois que vous cliquez sur enregistrer",
+	"bsvariables": "_variables.scss",
+	"bsvariables.description": "Remplacez ici les variables bootstrap. Vous pouvez également utiliser un outil comme <a href=\"https://bootstrap.build/app\">bootstrap.build</a> et coller le résultat ici.<br/>Les modifications nécessitent une régénération et un redémarrage.",
+	"bsvariables.enable": "Activer _variables.scss"
+}

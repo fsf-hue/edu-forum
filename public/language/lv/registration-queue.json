@@ -1,0 +1,28 @@
+{
+	"queue": "Reģistrācijas rinda",
+	"no-users-in-queue": "There are no users in the registration queue.",
+	"description": "To enable this feature, go to <a href=\"%1\">Settings &rarr; User &rarr; User Registration</a> and set <strong>Registration Type</strong> to \"Admin Approval\".",
+	"requests": "Registration Requests",
+	"suspected-spam": "Suspected Spam",
+	"suspected-spam-description": "These registrations matched one or more known spam signals. A match is not proof — review the details before rejecting.",
+	"select-all": "Select all",
+	"reject-all": "",
+	"reject-all-confirm": "Do you want to reject all registration requests on this page?",
+	"reject-selected": "Reject Selected",
+	"reject-selected-confirm": "{count, plural, one {Do you want to reject {count} selected registration request?} other {Do you want to reject {count} selected registration requests?}}",
+	"list.name": "Vārds",
+	"list.email": "E-pasta adrese",
+	"list.ip": "IP adrese",
+	"list.time": "Datums",
+	"list.username-spam": "",
+	"list.email-spam": "",
+	"list.ip-spam": "",
+
+	"invitations": "Ielūgumi",
+	"invitations.description": "Zemāk skatīt visu nosūtīto ielūgumu sarakstu. Izmantot ctrl-f, lai meklētu e-pasta adresi vai lietotājvārdu sarakstā. <br><br>Lietotājvārds tiks parādīts pa labi no e-pasta adresēm tiem lietotājiem, kas ir atbildējuši uz saviem ielūgumiem.",
+	"invitations.inviter-username": "Lietotājs, kurš uzaicināja",
+	"invitations.invitee-email": "Uzaicinātā lietotāja e-pasta adrese",
+	"invitations.invitee-username": "Uzaicinātais lietotājvārds (ja ir jau reģistrējies(-jusies))",
+
+	"invitations.confirm-delete": "Vai tiešām vēlies izdzēst šo ielūgumu?"
+}

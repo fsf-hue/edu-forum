@@ -1,0 +1,26 @@
+{
+	"you-are-on": "Vous êtes sur <strong>%1:%2</strong>",
+	"ip": "IP <strong>%1</strong>",
+	"nodes-responded": "%1 nœuds ont répondu en %2ms !",
+	"host": "hôte",
+	"primary": "principal / tâches",
+	"pid": "pid",
+	"nodejs": "nodejs",
+	"online": "en ligne",
+	"git": "git",
+	"process-memory": "rss/heap utilisé",
+	"system-memory": "mémoire système",
+	"used-memory-process": "Mémoire utilisée par le processus",
+	"used-memory-os": "Mémoire système utilisée",
+	"total-memory-os": "Mémoire système totale",
+	"load": "charge du système",
+	"cpu-usage": "utilisation du processeur",
+	"uptime": "temps de fonctionnement",
+
+	"registered": "Enregistrés",
+	"sockets": "Sockets",
+	"connection-count": "Nombre de connexions",
+	"guests": "Invités",
+
+	"info": "Info"
+}

@@ -1,0 +1,28 @@
+{
+	"queue": "Kø",
+	"no-users-in-queue": "Det er ingen brukarar i registreringskøen.",
+	"description": "For å aktivere denne funksjonen, gå til <a href=\"%1\">Innstillingar &rarr; Brukar &rarr; Brukarregistrering</a> og set <strong>Registreringstype</strong> til «Godkjenning av administrator».",
+	"requests": "Registreringsførespurnader",
+	"suspected-spam": "Mistenkt spam",
+	"suspected-spam-description": "Desse registreringane samsvarte med eitt eller fleire kjende spamsignal. Eit treff er ikkje eit prov – sjå gjennom detaljane før du avviser.",
+	"select-all": "Vel alle",
+	"reject-all": "Avvis alle",
+	"reject-all-confirm": "Vil du avvise alle registreringsførespurnader på denne sida?",
+	"reject-selected": "Avvis valde",
+	"reject-selected-confirm": "{count, plural, one {Vil du avvise {count} vald registreringsførespurnad?} other {Vil du avvise {count} valde registreringsførespurnader?}}",
+	"list.name": "Namn",
+	"list.email": "E-post",
+	"list.ip": "IP-adresse",
+	"list.time": "Tidspunkt",
+	"list.username-spam": "<div class=&quot;text-start&quot;>Frekvens: %1<br/>Vises: %2<br/>Tillit: %3</div>",
+	"list.email-spam": "<div class=&quot;text-start&quot;>Frekvens: %1<br/>Vises: %2<br/>Tillit: %3</div>",
+	"list.ip-spam": "<div class=&quot;text-start&quot;>Frekvens %1<br/>Vises: %2<br/>Tillit: %3</div>",
+
+	"invitations": "Invitasjonar",
+	"invitations.description": "Administrer invitasjonar sendt til potensielle brukarar.",
+	"invitations.inviter-username": "Inviterande brukarnamn",
+	"invitations.invitee-email": "E-post til inviterte",
+	"invitations.invitee-username": "Brukarnamn til inviterte",
+
+	"invitations.confirm-delete": "Er du sikker på at du vil slette denne invitasjonen?"
+}

@@ -1,0 +1,19 @@
+{
+	"lead": "Կարգավորեք ձեր IP-ի սև ցուցակն այստեղ:",
+	"description": "Երբեմն օգտատերերի հաշվի արգելքը բավականաչափ զսպող չէ: Այլ դեպքերում, ֆորումի մուտքի սահմանափակումը կոնկրետ IP-ի կամ IP-ների մի շարքի համար լավագույն միջոցն է պաշտպանելու ֆորումը: Այս սցենարներում դուք կարող եք ավելացնել անհանգիստ IP հասցեներ կամ ամբողջ CIDR բլոկներ այս սև ցուցակում, և նրանց թույլ չի տրվի մուտք գործել կամ գրանցել նոր հաշիվ:",
+	"active-rules": "Ակտիվ կանոններ",
+	"validate": "Վավերացնել սև ցուցակը",
+	"apply": "Կիրառել սև ցուցակը",
+	"hints": "Syntax Hints",
+	"hint-1": "Սահմանեք մեկ IP հասցե յուրաքանչյուր տողի համար: Դուք կարող եք ավելացնել IP բլոկներ, քանի դեռ դրանք հետևում են CIDR ձևաչափին (օրինակ՝ 192.168.100.0/22):",
+	"hint-2": "Մեկնաբանություններում կարող եք ավելացնել՝ սկսած տողերից # նշանով:",
+
+	"validate.x-valid": "{count, plural, one {<strong>{%1}</strong> out of <strong>{count}</strong> rule valid.} other {<strong>{%1}</strong> out of <strong>{count}</strong> rules valid.}}",
+	"validate.x-invalid": "{count, plural, one {The following <strong>{count}</strong> rule is invalid:} other {The following <strong>{count}</strong> rules are invalid:}}",
+
+	"alerts.applied-success": "Կիրառվել է սև ցուցակը",
+
+	"analytics.blacklist-hourly": "Figure 11 &ndash; Blacklist hits per hour",
+	"analytics.blacklist-daily": "Figure 21 &ndash; Blacklist hits per day",
+	"ip-banned": "IP-ն արգելված է"
+}

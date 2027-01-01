@@ -1,0 +1,9 @@
+{
+  "name": "nodebb-plugin-edu-forum",
+  "version": "1.0.0",
+  "description": "Persian RTL Student & Teacher roles, Accepted Answers, and KaTeX LaTeX support for NodeBB",
+  "main": "library.js",
+  "dependencies": {
+    "katex": "^0.16.11"
+  }
+}

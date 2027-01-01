@@ -1,0 +1,26 @@
+{
+	"you-are-on": "Вы находитесь на %1:%2",
+	"ip": "IP <strong>%1</strong>",
+	"nodes-responded": "Узлов: %1. Время ответа %2мс!",
+	"host": "хост",
+	"primary": "основной / задачи",
+	"pid": "pid",
+	"nodejs": "nodejs",
+	"online": "онлайн",
+	"git": "git",
+	"process-memory": "rss / занято в куче",
+	"system-memory": "системная память",
+	"used-memory-process": "Память, занятая процессом",
+	"used-memory-os": "Занятая системная память",
+	"total-memory-os": "Всего системной памяти",
+	"load": "системная загрузка",
+	"cpu-usage": "загрузка процессора",
+	"uptime": "продолжительность работы",
+
+	"registered": "Авторизованных",
+	"sockets": "Сокеты",
+	"connection-count": "Количество подключений",
+	"guests": "Гостей",
+
+	"info": "Сырые данные"
+}

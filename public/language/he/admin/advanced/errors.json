@@ -1,0 +1,15 @@
+{
+	"errors": "שגיאות",
+	"figure-x": "דוגמא %1",
+	"error-events-per-day": "<code>%1</code> אירועים ביום",
+	"error.404": "לא נמצא 404",
+	"error.503": "השירות אינו זמין 503",
+	"manage-error-log": "ניהול לוג שגיאות",
+	"export-error-log": "יצוא לוג שגיאות (CSV)",
+	"clear-error-log": "נקוי לוג שגיאות",
+	"route": "נתיב",
+	"count": "כמות",
+	"no-routes-not-found": "הידד! אין שגיאות 404!",
+	"clear404-confirm": "האם לנקות את לוג שגיאות 404?",
+	"clear404-success": "שגיאות \"404 לא נמצא\" נוקו"
+}

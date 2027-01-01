@@ -1,0 +1,28 @@
+{
+	"queue": "Coda",
+	"no-users-in-queue": "Non ci sono utenti nella coda di registrazione.",
+	"description": "Per attivare questa funzione, vai in <a href=\"%1\">SImpostazioni &rarr; Utente &rarr; Registrazione utente</a> e imposta <strong>Tipo di registrazione</strong> a \"Approvazione amministratore\".",
+	"requests": "Richieste di registrazione",
+	"suspected-spam": "Presunto spam",
+	"suspected-spam-description": "Queste registrazioni corrispondono a uno o più segnali noti di spam. Una corrispondenza non costituisce una prova: controlla i dettagli prima di rifiutarle.",
+	"select-all": "Seleziona tutto",
+	"reject-all": "Rifiuta tutto",
+	"reject-all-confirm": "Vuoi rifiutare tutte le richieste di registrazione presenti in questa pagina?",
+	"reject-selected": "Rifiuta selezionate",
+	"reject-selected-confirm": "{count, plural, one {Vuoi rifiutare {count} richiesta di registrazione selezionata?} many {Vuoi rifiutare {count} richieste di registrazione selezionate?} other {Vuoi rifiutare {count} richieste di registrazione selezionate?}}",
+	"list.name": "Nome",
+	"list.email": "Email",
+	"list.ip": "IP",
+	"list.time": "Orario",
+	"list.username-spam": "<div class=&quot;text-start&quot;>Frequenza: %1<br/>Occorrenze: %2<br/>Fiducia: %3</div>",
+	"list.email-spam": "<div class=&quot;text-start&quot;>Frequenza: %1<br/>Occorrenze: %2<br/>Fiducia: %3</div>",
+	"list.ip-spam": "<div class=&quot;text-start&quot;>Frequenza: %1<br/>Occorrenze: %2<br/>Fiducia: %3</div>",
+
+	"invitations": "Inviti",
+	"invitations.description": "Di seguito è riportato l'elenco completo degli inviti inviati. Usa Ctrl-f per cercare attraverso la lista via email o nome utente. <br><br>Il nome utente sarà visualizzato a destra delle email per gli utenti che hanno riscattato i loro inviti.",
+	"invitations.inviter-username": "Nome dell'utente che invita",
+	"invitations.invitee-email": "Email dell'invitato",
+	"invitations.invitee-username": "Nome utente invitato (se registrato)",
+
+	"invitations.confirm-delete": "Sei sicuro di voler eliminare questo invito?"
+}

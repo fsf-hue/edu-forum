@@ -1,0 +1,23 @@
+{
+	"display.create": "Создать и ответить",
+	"display.like": "Проголосовать за",
+	"display.dislike": "Проголосовать против",
+	"display.follow": "Подписаться",
+	"display.object": "Открыть",
+	"title": "Регистрация адреса в Open Social Web",
+	"description": "Введите свой адрес в Open Social Web, чтобы зарегистрировать его для Activity Intents. Так вы сможете делиться материалами с этого форума в своём профиле в соцсети.",
+	"handle-label": "Адрес в Open Social Web",
+	"handle-placeholder": "username@example.com",
+	"register-button": "Зарегистрировать адрес",
+	"registered-handles": "Зарегистрированные адреса",
+	"no-handles": "Адреса ещё не зарегистрированы.",
+	"intents-label": "Поддерживаемые действия",
+	"register-error": "Не удалось зарегистрировать адрес. Проверьте формат адреса и попробуйте ещё раз.",
+	"invalid-handle": "Введите корректный адрес в формате @username@domain.com",
+	"trigger-title": "%1 через Open Social Web",
+	"trigger-description": "Войдите в учётную запись форума или выберите адрес в Open Social Web, чтобы выполнить это действие",
+	"trigger-your-handles": "Ваши зарегистрированные адреса",
+	"trigger-yes": "Да, использовать этот адрес",
+	"trigger-no-matching": "Ни один из зарегистрированных адресов не поддерживает это действие. Зарегистрируйте новый адрес или войдите.",
+	"please-wait": "Пожалуйста, подождите…"
+}
