@@ -64,6 +64,9 @@
 						throwOnError: false,
 						ignoredTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
 					});
+					el.querySelectorAll('.katex, .katex-display').forEach((k) => {
+						k.setAttribute('dir', 'ltr');
+					});
 				} catch (e) {
 					console.warn('[edu-forum] KaTeX render error:', e);
 				}
