@@ -64,8 +64,10 @@ async function main() {
 		maximumFileSize: 10240,
 		maximumImageSize: 5120,
 		allowedFileExtensions: 'png,jpg,jpeg,gif,webp,pdf,doc,docx,zip',
-		registrationType: 'normal',
-		allowRegistration: 1,
+		registrationType: 'disabled',
+		allowRegistration: 0,
+		privateUploads: 1,
+		privateUploadsExtensions: '',
 		showSiteTitle: 1,
 		'theme:type': 'harmony',
 		initialPostDelay: 0,
@@ -140,11 +142,17 @@ async function main() {
 	}
 
 	for (const cid of Object.values(createdCids)) {
-		await privileges.categories.give(['find', 'read', 'topics:read'], cid, 'guests');
+		await privileges.categories.rescind(['find', 'read', 'topics:read', 'topics:create', 'topics:reply'], cid, 'guests');
+		await privileges.categories.rescind(['upload:post:file'], cid, 'registered-users');
 		await privileges.categories.give(
-			['find', 'read', 'topics:read', 'topics:create', 'topics:reply', 'upload:post:image', 'upload:post:file'],
+			['find', 'read', 'topics:read', 'topics:create', 'topics:reply', 'upload:post:image'],
 			cid,
 			'registered-users'
+		);
+		await privileges.categories.give(
+			['upload:post:file', 'upload:post:image'],
+			cid,
+			'اساتید'
 		);
 	}
 

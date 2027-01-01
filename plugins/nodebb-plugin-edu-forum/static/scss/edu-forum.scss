@@ -123,6 +123,19 @@ pre, code, .katex, .katex-display {
 	margin-inline-end: 0.35rem;
 }
 
+.edu-badge-unsolved {
+	background-color: #fef3c7;
+	color: #92400e;
+	border: 1px solid #fcd34d;
+	font-size: 0.72rem;
+	padding: 0.15rem 0.5rem;
+	border-radius: 999px;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.25rem;
+	margin-inline-end: 0.35rem;
+}
+
 .edu-accept-btn {
 	font-size: 0.8rem;
 	padding: 0.2rem 0.6rem;

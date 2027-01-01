@@ -143,28 +143,42 @@
 		const mainTitleEl = document.querySelector('[component="topic/title"]');
 		if (mainTitleEl) {
 			mathTargets.push(mainTitleEl);
-			if (ajaxify.data.template && ajaxify.data.template.topic && ajaxify.data.isSolved && !mainTitleEl.querySelector('.edu-badge-solved')) {
+			if (ajaxify.data.template && ajaxify.data.template.topic && !mainTitleEl.querySelector('.edu-badge-solved, .edu-badge-unsolved')) {
 				const badge = document.createElement('span');
-				badge.className = 'edu-badge-solved';
-				badge.innerHTML = '<i class="fa fa-check-circle"></i> حل شده';
-				mainTitleEl.prepend(badge);
+				if (ajaxify.data.isSolved) {
+					badge.className = 'edu-badge-solved';
+					badge.innerHTML = '<i class="fa fa-check-circle"></i> حل شده';
+					mainTitleEl.prepend(badge);
+				} else if (String(ajaxify.data.cid) !== '5') {
+					badge.className = 'edu-badge-unsolved';
+					badge.innerHTML = '<i class="fa fa-clock"></i> حل نشده';
+					mainTitleEl.prepend(badge);
+				}
 			}
 		}
 
 		if (Array.isArray(ajaxify.data.topics)) {
-			const solvedTids = new Set(
-				ajaxify.data.topics.filter(t => t && t.isSolved).map(t => String(t.tid))
-			);
+			const topicMap = new Map();
+			ajaxify.data.topics.forEach((t) => {
+				if (t && t.tid) topicMap.set(String(t.tid), t);
+			});
 			document.querySelectorAll('[component="category/topic"]').forEach((row) => {
 				const tid = row.getAttribute('data-tid');
+				const tData = topicMap.get(String(tid));
 				const titleLink = row.querySelector('[component="topic/header"] a');
 				if (titleLink) {
 					mathTargets.push(titleLink);
-					if (solvedTids.has(String(tid)) && !titleLink.parentElement.querySelector('.edu-badge-solved')) {
+					if (tData && !titleLink.parentElement.querySelector('.edu-badge-solved, .edu-badge-unsolved')) {
 						const badge = document.createElement('span');
-						badge.className = 'edu-badge-solved';
-						badge.innerHTML = '<i class="fa fa-check-circle"></i> حل شده';
-						titleLink.parentElement.prepend(badge);
+						if (tData.isSolved) {
+							badge.className = 'edu-badge-solved';
+							badge.innerHTML = '<i class="fa fa-check-circle"></i> حل شده';
+							titleLink.parentElement.prepend(badge);
+						} else if (String(tData.cid) !== '5') {
+							badge.className = 'edu-badge-unsolved';
+							badge.innerHTML = '<i class="fa fa-clock"></i> حل نشده';
+							titleLink.parentElement.prepend(badge);
+						}
 					}
 				}
 			});
