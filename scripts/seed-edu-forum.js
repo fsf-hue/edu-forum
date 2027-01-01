@@ -77,6 +77,7 @@ async function main() {
 		requireEmailConfirmation: 0,
 		sendValidationEmail: 0,
 		autoDetectLang: 0,
+		disableChat: 1,
 	});
 	console.log('Updated site config (fa-IR RTL, uploads, registration).');
 
